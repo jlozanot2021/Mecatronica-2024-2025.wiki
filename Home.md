@@ -8,4 +8,5 @@
 
 #### IMAGENES VECTORIALES
 Mejores que las imagenes normales a la hora de ampliar la imagen.
+
 SVG: Formato estandar de imágenes vectoriales.
