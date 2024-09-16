@@ -11,7 +11,9 @@ Mejores que las imagenes normales a la hora de ampliar la imagen.
 **SVG**: Formato estandar de imágenes vectoriales. Es un formato de texto que puedes abrir con editores de texto. Sintaxis de XML
 
 Hemos estado aprendiendo como realizar rectangulos, circulos, lineas, diferentes poligonos, frases y objetos en movimiento.
-Adjunto diferentes fotos
-[https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/prueba-rectanguloF3.png]
-[https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/prueba-rectangulo2F3.png]
-[https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/prueba-todoF3.png]
+Adjunto diferentes fotos de cosas que he copiado y otras de pruebas que he hecho para practicar
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/prueba-rectanguloF3.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/prueba-rectangulo2F3.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/prueba-todoF3.png)
+
+#### IKSPACE
