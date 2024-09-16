@@ -4,4 +4,4 @@
 
 * **Nombre**: Javier
 
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/Firefox_wallpaper.png)
+### Día 16-09
