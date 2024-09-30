@@ -21,7 +21,12 @@ Adjunto diferentes fotos de cosas que he copiado y otras de pruebas que he hecho
 # Dia 16/18/23-09
 
 En estas tres sesiones hemos aprendido a usar inkskape. A continuacion muchas muestras de lo aprendido:
-
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/Capturadesde2024-09-3017-33-18.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/Capturadesde2024-09-3017-34-06.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/Capturadesde2024-09-3017-34-53.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/Capturadesde2024-09-3017-35-22.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/Capturadesde2024-09-3017-35-43.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/Capturadesde2024-09-3017-36-14.png)
 # Día 30-09
 #### Diseño 3D
 
