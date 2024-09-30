@@ -1,10 +1,10 @@
 # Bitácora de la asignatura de mecatrónica
 
-## CV
+# CV
 
 * **Nombre**: Javier
 
-### Día 16-09
+# Día 16-09
 
 #### IMAGENES VECTORIALES
 Mejores que las imagenes normales a la hora de ampliar la imagen.
@@ -17,3 +17,14 @@ Adjunto diferentes fotos de cosas que he copiado y otras de pruebas que he hecho
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/prueba-todoF3.png)
 
 #### IKSPACE
+
+
+# Día 30-09
+#### Diseño 3D
+
+Primero hemos aprendido a movernos en FreeCAD.
+Hemos aprendido a crear cubos, cambiar sus propiedades y unirlos.
+
+Tambien a crear cilindros y cortar.
+
+Diferentes retos:
