@@ -18,6 +18,9 @@ Adjunto diferentes fotos de cosas que he copiado y otras de pruebas que he hecho
 
 #### IKSPACE
 
+# Dia 16/18/23-09
+
+En estas tres sesiones hemos aprendido a usar inkskape. A continuacion muchas muestras de lo aprendido:
 
 # Día 30-09
 #### Diseño 3D
