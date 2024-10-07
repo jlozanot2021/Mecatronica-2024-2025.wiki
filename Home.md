@@ -34,5 +34,9 @@ Hemos aprendido a crear cubos, cambiar sus propiedades y unirlos.
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/30_9_1.png)
 Tambien a crear cilindros y cortar.
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/30_9_2.png)
-Diferentes retos:
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/30_9_3.png)
+
+### Retos 
+
+##### Reto 6 y 7
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/30_9_3.png)
