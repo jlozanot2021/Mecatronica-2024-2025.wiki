@@ -42,5 +42,8 @@ Tambien a crear cilindros y cortar.
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/30_9_3.png)
 
 
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/30_9_3.png)
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/30_9_3.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia2-10.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-2.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-2.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-2.png)
