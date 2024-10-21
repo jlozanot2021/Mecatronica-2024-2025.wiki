@@ -40,3 +40,7 @@ Tambien a crear cilindros y cortar.
 
 ##### Reto 6 y 7
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/30_9_3.png)
+
+
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/30_9_3.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/30_9_3.png)
