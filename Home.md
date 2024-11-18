@@ -98,7 +98,7 @@ Hay un proceso matematico que relaciona variacion del angulo y velocidad de las 
 Usamos cuaterniones para evitar tener conflictos con las singularidades que ocurren a la hora de usar la Cinematica con ángulos.
  
 
-Para la dinámica hay que tener en cuenta tanto los pesos como las fuerzas para que el rovot se mueva.
+Para la dinámica hay que tener en cuenta tanto los pesos como las fuerzas para que el robot se mueva.
 
 
-
+Existe el arrastre bajo el agua, esto cambia las cosas.
