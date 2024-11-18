@@ -89,5 +89,16 @@ Hay paises que no pueden generar tanto alimento. Solución: cultivo de algas cos
 Sistemas Subacuatico Vehículo Manipulador (UVMS) El robot más antiguo es el Girona 500 y el más famoso es el OceanOne.
 
 
+Nomenclatura para submarino: Sistema NED x delante y derecha y z abajo.
 
+
+Hay un proceso matematico que relaciona variacion del angulo y velocidad de las articulaciones. Nos referimos a la Cinematica.
+
+
+Usamos cuaterniones para evitar tener conflictos con las singularidades que ocurren a la hora de usar la Cinematica con ángulos.
  
+
+Para la dinámica hay que tener en cuenta tanto los pesos como las fuerzas para que el rovot se mueva.
+
+
+
