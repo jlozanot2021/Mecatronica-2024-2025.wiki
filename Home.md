@@ -102,3 +102,6 @@ Para la dinámica hay que tener en cuenta tanto los pesos como las fuerzas para 
 
 
 Existe el arrastre bajo el agua, esto cambia las cosas.
+
+
+El indice de flotabilidad es negativo y la gravedad positiva debido al sistema de referencia NED
