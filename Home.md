@@ -59,3 +59,17 @@ Tambien a crear cilindros y cortar.
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/reto4-1.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/reto5-1.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/retos8-1.png)
+
+
+
+
+
+
+
+
+
+
+
+
+# Mecatrónica en un proyecto real
+ 
