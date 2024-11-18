@@ -71,5 +71,23 @@ Tambien a crear cilindros y cortar.
 
 
 
-# Mecatrónica en un proyecto real
+# Mecatrónica en un Proyecto Real
+
+Lo primero que hay que tener en cuenta a la hora de crear un robot son la bateria,el ordenador y los motores.
+El algoritmo mas usado para robots bipedos es el de pendulo invertido.
+Robot requiere tanto parte fisica como software donde se encuentra la teoría.
+
+##### La Mecatrónica
+
+En primer lugar, no tiene porque ser un proceso indutrial. La definición es muy variada según a quien preguntes.
+
+##### Problema del mundo
+
+Hay paises que no pueden generar tanto alimento. Solución: cultivo de algas cosechada en el mar. Para ello, se pueden usar robots submarinos. 
+
+
+Sistemas Subacuatico Vehículo Manipulador (UVMS) El robot más antiguo es el Girona 500 y el más famoso es el OceanOne.
+
+
+
  
