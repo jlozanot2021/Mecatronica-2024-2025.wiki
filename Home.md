@@ -113,5 +113,11 @@ El indice de flotabilidad es negativo y la gravedad positiva debido al sistema d
 
 Una vez calculado todo lo anterior hay que buscar un hardware determinado (más para marinos). 
 
-Hidroscopía: propiedad de los materiales define la caracteristica que permite que cambien sus propiedades fisicas bajo el agua. Varia masa y volumen. El ABS es el plastico que mas se usa en la indutria ya que es hidroscopio (aunque si se quema es muy contaminante)
+Hidroscopía: propiedad de los materiales define la caracteristica que permite que cambien sus propiedades fisicas bajo el agua. Varia masa y volumen. 
 
+El ABS es el plastico que mas se usa en la indutria ya que es hidroscopio (aunque si se quema es muy contaminante). Acido Polilactico (PLA): No es hidroscopico. 
+
+Si la entrada es lo mismo que salida es un sistema
+
+
+Meta control: Si falla un motor se cambia el sistema para funcionar sin él
