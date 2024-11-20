@@ -73,6 +73,8 @@ Tambien a crear cilindros y cortar.
 
 # Mecatrónica en un Proyecto Real
 
+### Día 1
+
 Lo primero que hay que tener en cuenta a la hora de crear un robot son la bateria,el ordenador y los motores.
 El algoritmo mas usado para robots bipedos es el de pendulo invertido.
 Robot requiere tanto parte fisica como software donde se encuentra la teoría.
@@ -92,7 +94,7 @@ Sistemas Subacuatico Vehículo Manipulador (UVMS) El robot más antiguo es el Gi
 Nomenclatura para submarino: Sistema NED x delante y derecha y z abajo.
 
 
-Hay un proceso matematico que relaciona variacion del angulo y velocidad de las articulaciones. Nos referimos a la Cinematica.
+Hay un proceso matematico que relaciona variacion del ángulo y velocidad de las articulaciones. Nos referimos a la Cinematica.
 
 
 Usamos cuaterniones para evitar tener conflictos con las singularidades que ocurren a la hora de usar la Cinematica con ángulos.
@@ -105,3 +107,11 @@ Existe el arrastre bajo el agua, esto cambia las cosas.
 
 
 El indice de flotabilidad es negativo y la gravedad positiva debido al sistema de referencia NED
+
+
+### Día 2
+
+Una vez calculado todo lo anterior hay que buscar un hardware determinado (más para marinos). 
+
+Hidroscopía: propiedad de los materiales define la caracteristica que permite que cambien sus propiedades fisicas bajo el agua. Varia masa y volumen. El ABS es el plastico que mas se usa en la indutria ya que es hidroscopio (aunque si se quema es muy contaminante)
+
