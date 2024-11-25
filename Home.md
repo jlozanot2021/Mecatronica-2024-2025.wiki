@@ -124,3 +124,5 @@ Meta control: Si falla un motor se cambia el sistema para funcionar sin él
 
 
 ### Día 3
+
+Motor electrico a circuito hidraulico. 
