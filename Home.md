@@ -121,3 +121,6 @@ Si la entrada es lo mismo que salida es un sistema
 
 
 Meta control: Si falla un motor se cambia el sistema para funcionar sin él
+
+
+### Día 3
