@@ -126,3 +126,9 @@ Meta control: Si falla un motor se cambia el sistema para funcionar sin él
 ### Día 3
 
 Motor electrico a circuito hidraulico. 
+
+### Día 4
+
+Software: se usa ROS. 
+
+Onda electromagnetica: si no necesita medio para moverse. En el caso de la luz en el agua
