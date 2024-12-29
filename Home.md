@@ -16,11 +16,9 @@ Adjunto diferentes fotos de cosas que he copiado y otras de pruebas que he hecho
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/prueba-rectangulo2F3.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/prueba-todoF3.png)
 
-#### IKSPACE
-
 # Diseño 2D
 
-En estas tres sesiones hemos aprendido a usar inkskape. A continuacion muchas muestras de lo aprendido:
+En estas tres sesiones hemos aprendido a usar inkskape. A continuacion muchas muestras de lo aprendido sinedo estos ejemplos o pruebas hechas por mi:
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/Capturadesde2024-09-3017-33-18.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/Capturadesde2024-09-3017-34-06.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/Capturadesde2024-09-3017-34-53.png)
@@ -28,6 +26,8 @@ En estas tres sesiones hemos aprendido a usar inkskape. A continuacion muchas mu
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/Capturadesde2024-09-3017-35-43.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/Capturadesde2024-09-3017-36-14.png)
 # Diseño 3D
+
+## FreeCAD
 
 Primero hemos aprendido a movernos en FreeCAD.
 Hemos aprendido a crear cubos, cambiar sus propiedades y unirlos.
@@ -38,11 +38,21 @@ Tambien a crear cilindros y cortar.
 
 ### Retos 
 
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia2-10.png)
+
+##### Reto 3
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/reto3-1.png)
+##### Reto 4
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/reto4-1.png)
+##### Reto 5
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/reto5-1.png)
 ##### Reto 6 y 7
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/30_9_3.png)
+##### Reto 8
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/retos8-1.png)
 
+## Croquis
 
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia2-10.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-2.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-3.png)
@@ -53,16 +63,6 @@ Tambien a crear cilindros y cortar.
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-8.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-9.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-10.png)
-
-
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/reto3-1.png)
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/reto4-1.png)
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/reto5-1.png)
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/retos8-1.png)
-
-
-
-
 
 
 
