@@ -75,6 +75,16 @@ Tambien podemos cambiar la orientacion del plano del croquis para que las figura
 
 
 #### Reto 1
+![Captura desde 2024-10-07 23-41-51](https://github.com/user-attachments/assets/4f96ccd5-424b-460f-b603-1d8b6c467051)
+#### Reto 2
+![Captura desde 2024-10-07 23-44-25](https://github.com/user-attachments/assets/8cf8d916-1d7d-4e8e-beb2-3eeafd7bad96)
+#### Reto 3
+![Captura desde 2024-10-07 23-50-34](https://github.com/user-attachments/assets/f721e584-c368-47d0-88d9-f6f7c04ff21e)
+#### Reto 4
+![Captura desde 2024-10-07 23-57-41](https://github.com/user-attachments/assets/6952f1a2-5ea8-4bf6-b435-d8648721bc06)
+#### Reto 6 
+![Captura desde 2024-10-08 00-08-18](https://github.com/user-attachments/assets/fa925f1d-6742-4d46-8f8f-59726a7aaa26)
+
 
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-2.png)
