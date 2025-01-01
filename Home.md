@@ -85,14 +85,19 @@ Tambien podemos cambiar la orientacion del plano del croquis para que las figura
 #### Reto 6 
 ![Captura desde 2024-10-08 00-08-18](https://github.com/user-attachments/assets/fa925f1d-6742-4d46-8f8f-59726a7aaa26)
 
+## Planos y ensamblajes 
 
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-2.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-3.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-4.png)
 
-
-
+![Captura desde 2024-10-09 14-44-19](https://github.com/user-attachments/assets/340254b1-2657-4ad5-9133-0a7c0029da66)
+![Captura desde 2024-10-09 14-46-22](https://github.com/user-attachments/assets/d231db2d-f2e4-41ed-aff6-dfe549a0c445)
+![Captura desde 2024-10-09 14-46-32](https://github.com/user-attachments/assets/885cfabb-146e-4510-8646-d7d50486b92e)
+# Pinzas
+![Captura desde 2024-10-21 14-23-56](https://github.com/user-attachments/assets/f6933075-d3df-481e-ae5d-3e3f5f5ec597)
+![Captura desde 2024-10-21 14-24-03](https://github.com/user-attachments/assets/214faaf4-1d8d-41a1-9fc1-76f5c272fbf1)
 
 # Mecatrónica en un Proyecto Real
 
