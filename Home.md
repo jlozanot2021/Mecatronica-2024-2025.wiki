@@ -52,21 +52,34 @@ Tambien a crear cilindros y cortar.
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/retos8-1.png)
 
 ## Croquis
+En este tema aprendimos a generar diseños 3D a partir de dibujos 2D
+
+Primero se genera el croquis:
+
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-5.png)
+Despues se hace una extrusion:
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-6.png)
+
+Ademas, se puede agregar un fichero SVG para generarlos
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-8.png)
+Ejemplo 3: Base rectangular con taladro
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-9.png)
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-10.png)
+
+Ejemplo 4: Prisma de base triangular
+Tambien podemos cambiar la orientacion del plano del croquis para que las figuras salgan de diferentes maneras.
+![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-7.png)
+
+
+### Retos 
+
+
+#### Reto 1
 
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-2.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-3.png)
 ![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-4.png)
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-5.png)
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-6.png)
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-7.png)
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-8.png)
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-9.png)
-![](https://github.com/jlozanot2021/Mecatronica-2024-2025/blob/main/images/dia-7-10-10.png)
-
-
-
-
 
 
 
