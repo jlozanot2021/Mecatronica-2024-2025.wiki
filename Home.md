@@ -104,6 +104,9 @@ Tambien podemos cambiar la orientacion del plano del croquis para que las figura
 En estas sesiones aprendimos lo que es un PCB y a usar Kicad para generar PCBS propios. 
 Algunas fotos de las sesiones:
 
+![Captura desde 2024-10-28 14-57-59](https://github.com/user-attachments/assets/39498cc9-32bd-4fa7-a2ba-1236d261a9c5)
+![Captura desde 2024-10-28 14-57-37](https://github.com/user-attachments/assets/740c202d-7ad7-429c-85ef-b5853b80447e)
+![Captura desde 2024-10-28 14-57-49](https://github.com/user-attachments/assets/d0930df7-c503-4430-9e83-4dc9ac3c20da)
 
 # Mecatrónica en un Proyecto Real
 
